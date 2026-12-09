@@ -1,0 +1,16 @@
+.env
+.env.*
+config.json
+config.json.bak
+data/
+node_modules/
+chrome-profile/
+logs/
+*.log
+scratch/
+state/
+scripts-*.sh
+MAINTENANCE.md
+demo/
+src/*.local.mjs
+.DS_Store
